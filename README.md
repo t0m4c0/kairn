@@ -102,7 +102,7 @@ sudo dnf install webkit2gtk4.1-devel librsvg2-devel libappindicator-gtk3-devel
 ```
 
 ```bash
-git clone https://github.com/<you>/kairn.git
+git clone https://github.com/t0m4c0/kairn.git
 cd kairn
 npm install
 npm run tauri dev      # run in development

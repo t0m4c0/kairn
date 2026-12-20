@@ -91,7 +91,7 @@
           <p>Un explorateur de fichiers rapide, léger et libre pour Linux et Windows.<br />Construit avec Tauri, Rust et Svelte. Disques distants propulsés par rclone.</p>
           <p class="dim">Un cairn est un empilement de pierres qui balise un chemin.</p>
           <div class="links">
-            <button class="btn" onclick={() => openUrl('https://github.com/')}><ExternalLink size={13} />GitHub</button>
+            <button class="btn" onclick={() => openUrl('https://github.com/t0m4c0')}><ExternalLink size={13} />GitHub</button>
             <button class="btn" onclick={() => app.ask('shortcuts')}><Keyboard size={13} />Raccourcis</button>
             <button class="btn ghost" onclick={async () => { if (await app.confirm('Réinitialiser ?', 'Tous les paramètres (hors favoris) reviendront à leurs valeurs par défaut.')) { app.settings = { ...defaults, favorites: app.settings.favorites }; save(); } app.ask('settings'); }}>Réinitialiser</button>
           </div>
