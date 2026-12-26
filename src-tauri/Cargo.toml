@@ -1,6 +1,6 @@
 [package]
 name = "kairn"
-version = "0.1.0"
+version = "0.1.1"
 description = "Kairn — a fast, modern, open-source file explorer"
 authors = ["Malik"]
 license = "MIT"
